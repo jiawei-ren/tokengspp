@@ -41,8 +41,8 @@
           <p>Latent scene memory for 3D Gaussian reconstruction.</p>
         </div>
         <div class="page-resources" aria-label="Code and model resources">
-          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS/tree/b25b360f3319c140519845ea479bc563f2299854" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md" target="_blank" rel="noopener">Release notes <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS/blob/main/release_tokengspp.md" target="_blank" rel="noopener">Release notes <span aria-hidden="true">↗</span></a>
           <a class="button primary" href="https://huggingface.co/jiaweir/tokengs/tree/main/checkpoints_26.06" target="_blank" rel="noopener">Model weights <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -124,7 +124,7 @@
         <p class="evidence-note" id="dl3dv-note">
           The three DL3DV scenes use 15 posed images at 512 × 896 across two overlapping chunks,
           with 50 joint refinement steps.
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#run-stitching">Stitching instructions ↗</a>
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_tokengspp.md#run-stitching">Stitching instructions ↗</a>
         </p>
       </section>
 
@@ -224,7 +224,7 @@
           </table>
         </div>
         <p class="evidence-note">All runs use 256 × 448 images and a scene scale of 0.15. Scene-latent tuning runs for 50 steps at a learning rate of 0.01.
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#tokengs-results-across-input-counts">Benchmark protocol and results ↗</a></p>
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_tokengspp.md#tokengs-results-across-input-counts">Benchmark protocol and results ↗</a></p>
       </section>
 
       <section
@@ -290,7 +290,7 @@
         <dl id="long-facts" class="long-facts"></dl>
         <p class="evidence-note">
           Run <code>python -m tokengs.stitch</code> on posed views to export a stitched Gaussian PLY.
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#run-stitching">Input format and command ↗</a>
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_tokengspp.md#run-stitching">Input format and command ↗</a>
         </p>
         <figure class="release-figure" id="stitching">
           <picture>
@@ -314,10 +314,10 @@
           <p>The release covers the scene-latent architecture, DL3DV benchmarks, and CUDA implementation for reconstructing long captures from overlapping chunks.</p>
         </div>
         <div class="resource-list">
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md" target="_blank" rel="noopener">
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_tokengspp.md" target="_blank" rel="noopener">
             <span><strong>TokenGS++ release notes</strong><small>Architecture, training ablations, evaluation, and stitching</small></span><span aria-hidden="true">↗</span>
           </a>
-          <a href="https://github.com/nv-tlabs/TokenGS/tree/b25b360f3319c140519845ea479bc563f2299854" target="_blank" rel="noopener">
+          <a href="https://github.com/nv-tlabs/TokenGS" target="_blank" rel="noopener">
             <span><strong>Source code</strong><small>Training, evaluation, and the multi-chunk stitching command</small></span><span aria-hidden="true">↗</span>
           </a>
           <a href="https://huggingface.co/jiaweir/tokengs/tree/main/checkpoints_26.06" target="_blank" rel="noopener">
