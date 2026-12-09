@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="tokengspp.css?v=20261209-11" />
     <script src="tokengspp.js?v=20261209-10" defer></script>
-    <script src="tokengspp-comparison.js?v=20261209-7" defer></script>
+    <script src="tokengspp-comparison.js?v=20261209-12" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -41,7 +41,8 @@
           <p>Latent scene memory for 3D Gaussian reconstruction.</p>
         </div>
         <div class="page-resources" aria-label="Code and model resources">
-          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS/tree/b25b360f3319c140519845ea479bc563f2299854" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md" target="_blank" rel="noopener">Release notes <span aria-hidden="true">↗</span></a>
           <a class="button primary" href="https://huggingface.co/jiaweir/tokengs/tree/main/checkpoints_26.06" target="_blank" rel="noopener">Model weights <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -123,7 +124,7 @@
         <p class="evidence-note" id="dl3dv-note">
           The three DL3DV scenes use 15 posed images at 512 × 896 across two overlapping chunks,
           with 50 joint refinement steps.
-          <a href="assets/releases/tokengspp-release-notes.md">Experimental checkpoint and stitching settings ↗</a>
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#run-stitching">Stitching instructions ↗</a>
         </p>
       </section>
 
@@ -138,7 +139,7 @@
         <div class="comparison-toolbar">
           <div class="comparison-selectors">
             <label class="comparison-scene-label" for="compare-scene">Scene
-              <select id="compare-scene" disabled><option>Preparing results…</option></select>
+              <select id="compare-scene" disabled><option>Select a scene</option></select>
             </label>
             <label class="comparison-scene-label" for="compare-variant">TokenGS++ variant
               <select id="compare-variant" disabled>
@@ -157,7 +158,7 @@
               <a id="compare-original-download" class="download-link" hidden download>Download PLY ↓</a></header>
             <div class="comparison-stage">
               <img id="compare-original-poster" alt="TokenGS held-out view preview" hidden loading="lazy" />
-              <div class="comparison-placeholder" id="compare-original-placeholder"><span>TokenGS</span><small>Matched results are being prepared</small></div>
+              <div class="comparison-placeholder" id="compare-original-placeholder"><span>TokenGS</span><small>Loading preview…</small></div>
               <iframe id="compare-original" title="TokenGS feed-forward comparison viewer" allow="fullscreen" hidden></iframe>
             </div>
             <p id="compare-original-settings" class="comparison-settings">6 input views · 256 × 448 · Feed-forward</p>
@@ -167,7 +168,7 @@
               <a id="compare-update-download" class="download-link" hidden download>Download PLY ↓</a></header>
             <div class="comparison-stage">
               <img id="compare-update-poster" alt="TokenGS++ held-out view preview" hidden loading="lazy" />
-              <div class="comparison-placeholder" id="compare-update-placeholder"><span>TokenGS++</span><small>Matched results are being prepared</small></div>
+              <div class="comparison-placeholder" id="compare-update-placeholder"><span>TokenGS++</span><small>Loading preview…</small></div>
               <iframe id="compare-update" title="TokenGS++ feed-forward comparison viewer" allow="fullscreen" hidden></iframe>
             </div>
             <p id="compare-update-settings" class="comparison-settings">6 input views · 256 × 448 · Feed-forward · SSIM</p>
@@ -175,11 +176,10 @@
         </div>
         <div class="comparison-launch">
           <button id="compare-load" class="button primary" type="button" hidden>Try again</button>
-          <p id="compare-status" role="status" aria-live="polite">Preparing the comparison…</p>
+          <p id="compare-status" role="status" aria-live="polite">Loading scene list…</p>
         </div>
-        <p class="evidence-note" id="compare-note">Matched inputs and inference settings; checkpoint training recipes also differ.
-          These three scenes are qualitative examples, not a full benchmark. The original-architecture checkpoint has
-          not been verified as the exact checkpoint behind the paper’s tables. Resolutions are H × W.</p>
+        <p class="evidence-note" id="compare-note">These three DL3DV examples use the public six-view TokenGS checkpoint
+          and the SSIM and LPIPS variants of TokenGS++. Each model uses its own camera normalization and a scene scale of 0.15.</p>
       </section>
 
       <section id="model" class="section section-tinted" aria-labelledby="model-title">
@@ -223,9 +223,8 @@
             </tbody>
           </table>
         </div>
-        <p class="evidence-note">Fixed scene scale 0.15. Scene-latent tuning: 50 steps, learning rate 0.01.
-          These reported benchmark values are separate from the three-scene visual comparison above.
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_2026.6.md">Evaluation protocol and source ↗</a></p>
+        <p class="evidence-note">All runs use 256 × 448 images and a scene scale of 0.15. Scene-latent tuning runs for 50 steps at a learning rate of 0.01.
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#tokengs-results-across-input-counts">Benchmark protocol and results ↗</a></p>
       </section>
 
       <section
@@ -290,9 +289,8 @@
         </div>
         <dl id="long-facts" class="long-facts"></dl>
         <p class="evidence-note">
-          Interactive reconstructions from the experimental eight-view model.
-          Historical tuning settings were not recorded; these examples illustrate
-          scene extent and do not quantify novel-view accuracy.
+          Run <code>python -m tokengs.stitch</code> on posed views to export a stitched Gaussian PLY.
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md#run-stitching">Input format and command ↗</a>
         </p>
         <figure class="release-figure" id="stitching">
           <picture>
@@ -313,54 +311,20 @@
         <div class="release-intro">
           <p class="eyebrow">CODE, CHECKPOINTS &amp; DOCUMENTATION</p>
           <h2 id="release-heading">Implementation and model checkpoints.</h2>
-          <p>
-            Source code, pretrained checkpoints, and evaluation protocols for
-            TokenGS++. The technical report describes the latent-memory
-            architecture, scene-latent optimization, and multi-chunk stitching.
-          </p>
-          <p class="release-state">
-            <span class="status-dot"></span> 2-, 4-, and 6-view checkpoints available · stitching implementation pending release
-          </p>
+          <p>The release covers the scene-latent architecture, DL3DV benchmarks, and CUDA implementation for reconstructing long captures from overlapping chunks.</p>
         </div>
         <div class="resource-list">
-          <a
-            href="https://github.com/nv-tlabs/TokenGS"
-            target="_blank"
-            rel="noopener"
-            ><span
-              ><strong>Code repository</strong
-              ><small>Model implementation and inference utilities</small></span
-            ><span aria-hidden="true">↗</span></a
-          >
-          <a
-            href="assets/releases/tokengspp-technical-notes.pdf"
-            target="_blank"
-            rel="noopener"
-            ><span
-              ><strong>Technical report</strong
-              ><small
-                >Architecture, optimization, and stitching · draft PDF</small
-              ></span
-            ><span aria-hidden="true">↗</span></a
-          >
-          <a href="https://github.com/nv-tlabs/TokenGS/blob/main/release_2026.6.md" target="_blank" rel="noopener"
-            ><span
-              ><strong>Model and evaluation guide</strong
-              ><small
-                >Checkpoint configurations and DL3DV evaluation protocol</small
-              ></span
-            ><span aria-hidden="true">↓</span></a
-          >
-          <a href="https://research.nvidia.com/labs/toronto-ai/tokengs/demo.html" target="_blank" rel="noopener"
-            ><span
-              ><strong>Interactive demo</strong
-              ><small
-                >TokenGS inference interface, when available</small
-              ></span
-            ><span aria-hidden="true">↗</span></a
-          >
+          <a href="https://github.com/nv-tlabs/TokenGS/blob/b25b360f3319c140519845ea479bc563f2299854/release_tokengspp.md" target="_blank" rel="noopener">
+            <span><strong>TokenGS++ release notes</strong><small>Architecture, training ablations, evaluation, and stitching</small></span><span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/nv-tlabs/TokenGS/tree/b25b360f3319c140519845ea479bc563f2299854" target="_blank" rel="noopener">
+            <span><strong>Source code</strong><small>Training, evaluation, and the multi-chunk stitching command</small></span><span aria-hidden="true">↗</span>
+          </a>
           <a href="https://huggingface.co/jiaweir/tokengs/tree/main/checkpoints_26.06" target="_blank" rel="noopener">
-            <span><strong>TokenGS++ model weights</strong><small>2-, 4-, and 6-view checkpoints · SSIM and LPIPS variants</small></span><span aria-hidden="true">↗</span>
+            <span><strong>2-, 4-, and 6-view checkpoints</strong><small>256 × 448 models trained with the SSIM or LPIPS loss</small></span><span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://huggingface.co/jiaweir/tokengs/blob/main/checkpoints_tokengspp/tokengspp_8v_512_l2lpips.safetensors" target="_blank" rel="noopener">
+            <span><strong>8-view stitching checkpoint</strong><small>Experimental 512 × 896 model used for the long-video reconstructions</small></span><span aria-hidden="true">↗</span>
           </a>
         </div>
         <div class="citation-note">

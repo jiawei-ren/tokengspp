@@ -156,10 +156,10 @@
     start, stop: () => stop(), available: () => Boolean(selected),
   });
   fetch(manifestPath).then(async (response) => {
-    if (!response.ok) throw new Error("Matched model results are being prepared. Interactive views will appear when the assets are ready.");
+    if (!response.ok) throw new Error("Could not load the comparison scenes. Reload the page to try again.");
     const manifest = await response.json();
     entries = (manifest.scenes || []).filter((entry) => available(entry.original) && available(entry.variants?.ssim) && available(entry.variants?.lpips));
-    if (manifest.status === "pending" || !entries.length) throw new Error("Matched model results are being prepared. Interactive views will appear when the assets are ready.");
+    if (!entries.length) throw new Error("No comparison scenes could be loaded. Reload the page to try again.");
     const select = element("compare-scene");
     select.replaceChildren();
     entries.forEach((entry) => { const option = document.createElement("option"); option.value = entry.id; option.textContent = entry.title; select.append(option); });
