@@ -1,0 +1,956 @@
+{
+  "dl3dv": [
+    {
+      "id": "dl3dv-27-library",
+      "title": "DL3DV · library",
+      "description": "Two overlapping eight-view chunks, joined with the separate stitching method and joint Scene Tuning.",
+      "poster": "assets/tokengspp/dl3dv-27-library/poster.jpg",
+      "inputs": "assets/tokengspp/dl3dv-27-library/inputs.jpg",
+      "ply": "assets/tokengspp/dl3dv-27-library/scene.ply",
+      "inputViews": 15,
+      "chunkCount": 2,
+      "steps": 50,
+      "camera": [
+        -0.5984269380569458,
+        -0.0601421482861042,
+        -0.5588891506195068
+      ],
+      "target": [
+        0.2874751687049866,
+        0.04397657886147499,
+        9.40124797821045
+      ],
+      "fov": 95.14374096773356,
+      "subtitle": "15 posed views · 2 overlapping chunks"
+    },
+    {
+      "id": "dl3dv-21-bus-shelter",
+      "title": "DL3DV · bus shelter",
+      "description": "Two overlapping eight-view chunks, joined with the separate stitching method and joint Scene Tuning.",
+      "poster": "assets/tokengspp/dl3dv-21-bus-shelter/poster.jpg",
+      "inputs": "assets/tokengspp/dl3dv-21-bus-shelter/inputs.jpg",
+      "ply": "assets/tokengspp/dl3dv-21-bus-shelter/scene.ply",
+      "inputViews": 15,
+      "chunkCount": 2,
+      "steps": 50,
+      "camera": [
+        1.1736772060394287,
+        -0.03195798397064209,
+        -0.7261297702789307
+      ],
+      "target": [
+        0.5915502309799194,
+        0.050935059785842896,
+        9.256568908691406
+      ],
+      "fov": 96.74664012126648,
+      "subtitle": "15 posed views · 2 overlapping chunks"
+    },
+    {
+      "id": "dl3dv-1-conservatory",
+      "title": "DL3DV · conservatory",
+      "description": "Two overlapping eight-view chunks, joined with the separate stitching method and joint Scene Tuning.",
+      "poster": "assets/tokengspp/dl3dv-1-conservatory/poster.jpg",
+      "inputs": "assets/tokengspp/dl3dv-1-conservatory/inputs.jpg",
+      "ply": "assets/tokengspp/dl3dv-1-conservatory/scene.ply",
+      "inputViews": 15,
+      "chunkCount": 2,
+      "steps": 50,
+      "camera": [
+        1.3094741106033325,
+        -0.01888413168489933,
+        -0.16712841391563416
+      ],
+      "target": [
+        0.672632098197937,
+        -0.05203631520271301,
+        9.812518119812012
+      ],
+      "fov": 98.56019355584176,
+      "subtitle": "15 posed views · 2 overlapping chunks"
+    }
+  ],
+  "long": [
+    {
+      "id": "sea",
+      "title": "Sea · coastal railway",
+      "description": "A coastal street and railway, reconstructed from 226 selected views across 15 chunks.",
+      "poster": "assets/tokengspp/sea/poster.jpg",
+      "ply": "assets/tokengspp/sea/scene.ply",
+      "inputViews": 226,
+      "chunkCount": 15,
+      "steps": null,
+      "camera": [
+        -0.15205290913581848,
+        0.054581232368946075,
+        -1.478675127029419
+      ],
+      "target": [
+        -1.3161952495574951,
+        0.6795172095298767,
+        8.433650970458984
+      ],
+      "up": [
+        -0.004444971680641174,
+        0.9979758262634277,
+        -0.06344075500965118
+      ],
+      "fov": 62.028054674530395,
+      "verticalFov": 37.88109460560657,
+      "inputVideo": "assets/tokengspp/sea/input.mp4",
+      "inputVideoPoster": "assets/tokengspp/sea/input-poster.jpg",
+      "inputVideoProvenance": {
+        "assetSha256": "c43b4e432efa76efda3dd0a7df0d856ad7288c292d72ea5371fd1a4688c37301",
+        "poster": {
+          "sha256": "39501982a79e011749e6331f02c08d129048eddd6285d457b8821133ae85b586"
+        }
+      }
+    },
+    {
+      "id": "nvidia-hq",
+      "title": "NVIDIA HQ · courtyard",
+      "description": "An outdoor courtyard and canopy, reconstructed from 181 selected views across 12 chunks.",
+      "poster": "assets/tokengspp/nvidia-hq/poster.jpg",
+      "ply": "assets/tokengspp/nvidia-hq/scene.ply",
+      "inputViews": 181,
+      "chunkCount": 12,
+      "steps": null,
+      "camera": [
+        2.170043706893921,
+        -1.0873208045959473,
+        -0.28865569829940796
+      ],
+      "target": [
+        0.8481335639953613,
+        -0.33289939165115356,
+        9.594836235046387
+      ],
+      "fov": 75.17392263776019,
+      "inputVideo": "assets/tokengspp/nvidia-hq/input.mp4",
+      "inputVideoPoster": "assets/tokengspp/nvidia-hq/input-poster.jpg",
+      "inputVideoProvenance": {
+        "assetSha256": "a30ba3fd54bb7a25ef040e22aa6c0eeb62cfdc7d419d876c9c5a88f774d98529",
+        "poster": {
+          "sha256": "6257b3d5d21844f9c72984ef559dd937fbdb4ec7a54c1061d21f2dc1b5846abc"
+        }
+      }
+    },
+    {
+      "id": "senkai",
+      "title": "Senkai · stone corridors",
+      "description": "A walkthrough of stone corridors and courtyards, reconstructed from 226 selected views across 15 chunks.",
+      "poster": "assets/tokengspp/senkai/poster.jpg",
+      "ply": "assets/tokengspp/senkai/scene.ply",
+      "inputViews": 226,
+      "chunkCount": 15,
+      "steps": null,
+      "camera": [
+        -0.01207752339541912,
+        0.08216749876737595,
+        -1.7700893878936768
+      ],
+      "target": [
+        9.706575393676758,
+        0.07520769536495209,
+        0.5852768421173096
+      ],
+      "fov": 98.3273128172285,
+      "inputVideo": "assets/tokengspp/senkai/input.mp4",
+      "inputVideoPoster": "assets/tokengspp/senkai/input-poster.jpg",
+      "inputVideoProvenance": {
+        "assetSha256": "0bbe59280eabd846fecceee1c1433e761af8c63521736a590938c3a489d0122a",
+        "poster": {
+          "sha256": "f6ef25487568609cf72b3ea8fc664b7abde973bfb116993346505bdc69b7815b"
+        }
+      }
+    }
+  ],
+  "querysplat": [
+    {
+      "id": "querysplat-02",
+      "title": "Living room",
+      "description": "TokenGS++ reconstructed this scene from 6 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-02/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-02/token-preview.png",
+      "camera": [
+        0.00012103321932954714,
+        3.3362633985234424e-05,
+        9.085277270060033e-05
+      ],
+      "target": [
+        -5.89257906540297e-05,
+        0.00017211577142006718,
+        1.0000908527727006
+      ],
+      "up": [
+        -5.6313710956601426e-05,
+        1.0,
+        -0.00013876328011974692
+      ],
+      "fov": 56.76687792527497,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 6,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-02/input-000.png",
+        "assets/tokengspp/querysplat/scene-02/input-001.png",
+        "assets/tokengspp/querysplat/scene-02/input-002.png",
+        "assets/tokengspp/querysplat/scene-02/input-003.png",
+        "assets/tokengspp/querysplat/scene-02/input-004.png",
+        "assets/tokengspp/querysplat/scene-02/input-005.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            0.00012103321932954714,
+            3.3362633985234424e-05,
+            9.085277270060033e-05
+          ],
+          "target": [
+            -5.89257906540297e-05,
+            0.00017211577142006718,
+            1.0000908527727006
+          ],
+          "up": [
+            -5.6313710956601426e-05,
+            1.0,
+            -0.00013876328011974692
+          ],
+          "fov": 56.76687792527497
+        },
+        {
+          "position": [
+            0.27636003494262695,
+            -0.0020417405758053064,
+            0.11316075921058655
+          ],
+          "target": [
+            -0.15963861346244812,
+            -0.11882655159570277,
+            1.0054984390735626
+          ],
+          "up": [
+            -0.2578902542591095,
+            0.9661741256713867,
+            0.0004422656202223152
+          ],
+          "fov": 56.839926566258946
+        },
+        {
+          "position": [
+            0.8548885583877563,
+            0.32914987206459045,
+            0.9211084246635437
+          ],
+          "target": [
+            -0.053162217140197754,
+            -0.07805675268173218,
+            1.0192233175039291
+          ],
+          "up": [
+            -0.41572001576423645,
+            0.8475404381752014,
+            -0.3299274146556854
+          ],
+          "fov": 55.957174675322364
+        },
+        {
+          "position": [
+            0.4969002902507782,
+            0.31879860162734985,
+            0.500214159488678
+          ],
+          "target": [
+            -0.2176927626132965,
+            -0.02950364351272583,
+            1.1068789958953857
+          ],
+          "up": [
+            -0.45245757699012756,
+            0.8915362358093262,
+            -0.021097172051668167
+          ],
+          "fov": 56.24815361623341
+        },
+        {
+          "position": [
+            0.3790256381034851,
+            0.048360202461481094,
+            0.1943078637123108
+          ],
+          "target": [
+            0.2293783724308014,
+            0.07432452216744423,
+            1.182706356048584
+          ],
+          "up": [
+            -0.057537879794836044,
+            0.9977324604988098,
+            -0.034920960664749146
+          ],
+          "fov": 57.084884141822265
+        },
+        {
+          "position": [
+            0.7038254737854004,
+            0.2114759087562561,
+            0.6494188904762268
+          ],
+          "target": [
+            -0.16630345582962036,
+            -0.16697564721107483,
+            0.9650930166244507
+          ],
+          "up": [
+            -0.46309894323349,
+            0.8469836115837097,
+            -0.2610711455345154
+          ],
+          "fov": 55.92664330089115
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "6 input views · 50 tuning steps"
+    },
+    {
+      "id": "querysplat-11",
+      "title": "Indoor plants",
+      "description": "TokenGS++ reconstructed this scene from 6 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-11/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-11/token-preview.png",
+      "camera": [
+        4.346903006080538e-05,
+        5.6931094150058925e-05,
+        -3.6586290661944076e-05
+      ],
+      "target": [
+        -8.459613309241831e-05,
+        2.76118480542209e-05,
+        0.9999634137093381
+      ],
+      "up": [
+        -0.0003029672079719603,
+        1.0,
+        2.928044523287099e-05
+      ],
+      "fov": 56.19767175514661,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 6,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-11/input-000.png",
+        "assets/tokengspp/querysplat/scene-11/input-001.png",
+        "assets/tokengspp/querysplat/scene-11/input-002.png",
+        "assets/tokengspp/querysplat/scene-11/input-003.png",
+        "assets/tokengspp/querysplat/scene-11/input-004.png",
+        "assets/tokengspp/querysplat/scene-11/input-005.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            4.346903006080538e-05,
+            5.6931094150058925e-05,
+            -3.6586290661944076e-05
+          ],
+          "target": [
+            -8.459613309241831e-05,
+            2.76118480542209e-05,
+            0.9999634137093381
+          ],
+          "up": [
+            -0.0003029672079719603,
+            1.0,
+            2.928044523287099e-05
+          ],
+          "fov": 56.19767175514661
+        },
+        {
+          "position": [
+            -0.68470698595047,
+            0.2082148790359497,
+            0.21592989563941956
+          ],
+          "target": [
+            -0.006576716899871826,
+            -0.03444397449493408,
+            0.9096560776233673
+          ],
+          "up": [
+            0.37170132994651794,
+            0.9275370240211487,
+            -0.03890131413936615
+          ],
+          "fov": 56.322220772468846
+        },
+        {
+          "position": [
+            -0.7691813111305237,
+            0.38214537501335144,
+            0.6649648547172546
+          ],
+          "target": [
+            0.04919475317001343,
+            -0.0794539749622345,
+            1.0072903037071228
+          ],
+          "up": [
+            0.5458309650421143,
+            0.8107091784477234,
+            -0.2117055207490921
+          ],
+          "fov": 56.50413694478437
+        },
+        {
+          "position": [
+            -0.8781371712684631,
+            0.2878029942512512,
+            0.5483292937278748
+          ],
+          "target": [
+            0.019266784191131592,
+            0.04138697683811188,
+            0.9143146872520447
+          ],
+          "up": [
+            0.3552820384502411,
+            0.8954374194145203,
+            -0.2682657539844513
+          ],
+          "fov": 56.5727009036715
+        },
+        {
+          "position": [
+            -0.3121080994606018,
+            0.027491534128785133,
+            -0.053696177899837494
+          ],
+          "target": [
+            -0.06831374764442444,
+            -0.01736466772854328,
+            0.9150929227471352
+          ],
+          "up": [
+            0.11604148149490356,
+            0.9931026101112366,
+            0.01678028516471386
+          ],
+          "fov": 56.02154104450086
+        },
+        {
+          "position": [
+            -0.3131878674030304,
+            0.02926003932952881,
+            -0.054642077535390854
+          ],
+          "target": [
+            -0.0638970285654068,
+            -0.014844253659248352,
+            0.9127818383276463
+          ],
+          "up": [
+            0.1144118458032608,
+            0.9933077096939087,
+            0.015802079811692238
+          ],
+          "fov": 55.99757662556167
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "6 input views · 50 tuning steps"
+    },
+    {
+      "id": "querysplat-04",
+      "title": "Golden retriever",
+      "description": "TokenGS++ reconstructed this scene from 4 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-04/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-04/token-preview.png",
+      "camera": [
+        3.3124592846434098e-06,
+        2.8821157684433274e-05,
+        -7.94470397522673e-05
+      ],
+      "target": [
+        -0.0004264882813913573,
+        0.0003881325374095468,
+        0.9999204337509582
+      ],
+      "up": [
+        -0.00032068759901449084,
+        0.9999998807907104,
+        -0.0003594492736738175
+      ],
+      "fov": 48.10985938523876,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 4,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-04/input-000.png",
+        "assets/tokengspp/querysplat/scene-04/input-001.png",
+        "assets/tokengspp/querysplat/scene-04/input-002.png",
+        "assets/tokengspp/querysplat/scene-04/input-003.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            3.3124592846434098e-06,
+            2.8821157684433274e-05,
+            -7.94470397522673e-05
+          ],
+          "target": [
+            -0.0004264882813913573,
+            0.0003881325374095468,
+            0.9999204337509582
+          ],
+          "up": [
+            -0.00032068759901449084,
+            0.9999998807907104,
+            -0.0003594492736738175
+          ],
+          "fov": 48.10985938523876
+        },
+        {
+          "position": [
+            -0.10979010164737701,
+            -0.001237472053617239,
+            -0.027079982683062553
+          ],
+          "target": [
+            -0.0935512725263834,
+            -0.002735086833126843,
+            0.9727869797497988
+          ],
+          "up": [
+            0.10088466107845306,
+            0.9948981404304504,
+            -0.0001482947263866663
+          ],
+          "fov": 35.68538070174818
+        },
+        {
+          "position": [
+            0.22779756784439087,
+            0.015033549629151821,
+            0.09782630950212479
+          ],
+          "target": [
+            -0.20834746956825256,
+            -0.01656136754900217,
+            0.9971479848027229
+          ],
+          "up": [
+            -0.12897171080112457,
+            0.9912606477737427,
+            -0.027722645550966263
+          ],
+          "fov": 37.40392475789742
+        },
+        {
+          "position": [
+            -0.48769494891166687,
+            0.06663142144680023,
+            0.09898819029331207
+          ],
+          "target": [
+            -0.012468457221984863,
+            -0.016192227602005005,
+            0.9749447852373123
+          ],
+          "up": [
+            0.2615126669406891,
+            0.9638652801513672,
+            -0.05074099078774452
+          ],
+          "fov": 36.35576154549777
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "4 input views · 50 tuning steps"
+    },
+    {
+      "id": "querysplat-10",
+      "title": "French bulldog",
+      "description": "TokenGS++ reconstructed this scene from 5 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-10/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-10/token-preview.png",
+      "camera": [
+        7.834121061023325e-05,
+        5.932481508352794e-05,
+        2.486764788045548e-05
+      ],
+      "target": [
+        5.407204844232183e-05,
+        3.745932554011233e-05,
+        1.0000248676478805
+      ],
+      "up": [
+        -4.8934558435576037e-05,
+        1.0,
+        2.1864299924345687e-05
+      ],
+      "fov": 56.44681018095778,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 5,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-10/input-000.png",
+        "assets/tokengspp/querysplat/scene-10/input-001.png",
+        "assets/tokengspp/querysplat/scene-10/input-002.png",
+        "assets/tokengspp/querysplat/scene-10/input-003.png",
+        "assets/tokengspp/querysplat/scene-10/input-004.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            7.834121061023325e-05,
+            5.932481508352794e-05,
+            2.486764788045548e-05
+          ],
+          "target": [
+            5.407204844232183e-05,
+            3.745932554011233e-05,
+            1.0000248676478805
+          ],
+          "up": [
+            -4.8934558435576037e-05,
+            1.0,
+            2.1864299924345687e-05
+          ],
+          "fov": 56.44681018095778
+        },
+        {
+          "position": [
+            0.6433366537094116,
+            0.6592998504638672,
+            0.2974666953086853
+          ],
+          "target": [
+            0.09624689817428589,
+            0.03833496570587158,
+            0.8588002324104309
+          ],
+          "up": [
+            -0.6173620223999023,
+            0.7521851658821106,
+            0.2303943634033203
+          ],
+          "fov": 57.21338284423636
+        },
+        {
+          "position": [
+            -0.37061142921447754,
+            0.6061257719993591,
+            -0.06365952640771866
+          ],
+          "target": [
+            -0.09948080778121948,
+            0.13387316465377808,
+            0.7750690802931786
+          ],
+          "up": [
+            0.31148964166641235,
+            0.8675280213356018,
+            0.3877749443054199
+          ],
+          "fov": 56.308592501162124
+        },
+        {
+          "position": [
+            -0.4312359094619751,
+            0.11952128261327744,
+            0.15875160694122314
+          ],
+          "target": [
+            0.12241464853286743,
+            0.043079666793346405,
+            0.9879848957061768
+          ],
+          "up": [
+            0.23052968084812164,
+            0.9709310531616211,
+            -0.0644129291176796
+          ],
+          "fov": 56.47160289318568
+        },
+        {
+          "position": [
+            0.29227006435394287,
+            0.5651254653930664,
+            -0.050736118108034134
+          ],
+          "target": [
+            0.0632249116897583,
+            0.07612180709838867,
+            0.7909370772540569
+          ],
+          "up": [
+            -0.2484215646982193,
+            0.8653924465179443,
+            0.4351811408996582
+          ],
+          "fov": 57.301098655086726
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "5 input views · 50 tuning steps"
+    },
+    {
+      "id": "querysplat-12",
+      "title": "Folding bicycle",
+      "description": "TokenGS++ reconstructed this scene from 3 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-12/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-12/token-preview.png",
+      "camera": [
+        2.020012107095681e-05,
+        5.760164640378207e-05,
+        -4.1059938666876405e-06
+      ],
+      "target": [
+        0.0002338651211175602,
+        0.00012458900164347142,
+        0.9999958940061333
+      ],
+      "up": [
+        -0.00044214457739144564,
+        0.9999998807907104,
+        -6.689288420602679e-05
+      ],
+      "fov": 55.69416863903459,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 3,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-12/input-000.png",
+        "assets/tokengspp/querysplat/scene-12/input-001.png",
+        "assets/tokengspp/querysplat/scene-12/input-002.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            2.020012107095681e-05,
+            5.760164640378207e-05,
+            -4.1059938666876405e-06
+          ],
+          "target": [
+            0.0002338651211175602,
+            0.00012458900164347142,
+            0.9999958940061333
+          ],
+          "up": [
+            -0.00044214457739144564,
+            0.9999998807907104,
+            -6.689288420602679e-05
+          ],
+          "fov": 55.69416863903459
+        },
+        {
+          "position": [
+            -0.33203428983688354,
+            0.24514257907867432,
+            0.17619256675243378
+          ],
+          "target": [
+            0.1542091965675354,
+            -0.04844006896018982,
+            0.999221608042717
+          ],
+          "up": [
+            0.5591641068458557,
+            0.8283227682113647,
+            -0.03488173708319664
+          ],
+          "fov": 55.75330830822139
+        },
+        {
+          "position": [
+            0.18582089245319366,
+            0.11141639947891235,
+            0.08206689357757568
+          ],
+          "target": [
+            -0.00083942711353302,
+            -0.01781584322452545,
+            1.0559544563293457
+          ],
+          "up": [
+            -0.2187165915966034,
+            0.9718980193138123,
+            0.08704788237810135
+          ],
+          "fov": 55.99052069870892
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "3 input views · 50 tuning steps"
+    },
+    {
+      "id": "querysplat-14",
+      "title": "Graduation portrait",
+      "description": "TokenGS++ reconstructed this scene from 6 input photographs at 512 × 512 with 50 steps of scene-latent tuning.",
+      "ply": "assets/tokengspp/querysplat/scene-14/tokengspp-query-loss.ply",
+      "poster": "assets/tokengspp/querysplat/scene-14/token-preview.png",
+      "camera": [
+        2.742155447776895e-05,
+        -1.3217926607467234e-05,
+        1.0374509656685404e-05
+      ],
+      "target": [
+        9.53688195295399e-05,
+        -0.00018621633353177458,
+        1.0000103745096567
+      ],
+      "up": [
+        0.0004996995558030903,
+        0.9999998211860657,
+        0.00017296444275416434
+      ],
+      "fov": 34.229575761332256,
+      "fovConvention": "vertical",
+      "resolution": [
+        512,
+        512
+      ],
+      "inputViews": 6,
+      "inputPhotos": [
+        "assets/tokengspp/querysplat/scene-14/input-000.png",
+        "assets/tokengspp/querysplat/scene-14/input-001.png",
+        "assets/tokengspp/querysplat/scene-14/input-002.png",
+        "assets/tokengspp/querysplat/scene-14/input-003.png",
+        "assets/tokengspp/querysplat/scene-14/input-004.png",
+        "assets/tokengspp/querysplat/scene-14/input-005.png"
+      ],
+      "inputCameras": [
+        {
+          "position": [
+            2.742155447776895e-05,
+            -1.3217926607467234e-05,
+            1.0374509656685404e-05
+          ],
+          "target": [
+            9.53688195295399e-05,
+            -0.00018621633353177458,
+            1.0000103745096567
+          ],
+          "up": [
+            0.0004996995558030903,
+            0.9999998211860657,
+            0.00017296444275416434
+          ],
+          "fov": 34.229575761332256
+        },
+        {
+          "position": [
+            -0.5641855597496033,
+            0.024888096377253532,
+            0.16369014978408813
+          ],
+          "target": [
+            0.046624720096588135,
+            7.45430588722229e-05,
+            0.9550782442092896
+          ],
+          "up": [
+            0.11280461400747299,
+            0.9920401573181152,
+            -0.05596012622117996
+          ],
+          "fov": 33.4154299168236
+        },
+        {
+          "position": [
+            -0.8574315309524536,
+            0.11516878008842468,
+            0.7271066904067993
+          ],
+          "target": [
+            0.11680442094802856,
+            -0.013824045658111572,
+            0.9121072739362717
+          ],
+          "up": [
+            0.16040082275867462,
+            0.9729416966438293,
+            -0.16630089282989502
+          ],
+          "fov": 34.35109262757964
+        },
+        {
+          "position": [
+            -0.8573123216629028,
+            0.19257314503192902,
+            1.1011618375778198
+          ],
+          "target": [
+            0.09428197145462036,
+            -0.017464086413383484,
+            0.8767679333686829
+          ],
+          "up": [
+            0.15310540795326233,
+            0.956979513168335,
+            -0.24647323787212372
+          ],
+          "fov": 32.65429876392833
+        },
+        {
+          "position": [
+            0.28361329436302185,
+            0.005920841824263334,
+            0.0363907553255558
+          ],
+          "target": [
+            -0.040803730487823486,
+            -0.0013021859340369701,
+            0.9822773076593876
+          ],
+          "up": [
+            -0.06085284799337387,
+            0.9980587363243103,
+            -0.013249673880636692
+          ],
+          "fov": 34.27927955823442
+        },
+        {
+          "position": [
+            0.4378945529460907,
+            0.02128700353205204,
+            0.10658644139766693
+          ],
+          "target": [
+            -0.06153881549835205,
+            -0.0038653425872325897,
+            0.9725735038518906
+          ],
+          "up": [
+            -0.09632345288991928,
+            0.9949932098388672,
+            -0.02665250562131405
+          ],
+          "fov": 34.37737127701873
+        }
+      ],
+      "chunkCount": 1,
+      "steps": 50,
+      "subtitle": "6 input views · 50 tuning steps"
+    }
+  ]
+}

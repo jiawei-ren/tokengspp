@@ -1,0 +1,242 @@
+{
+  "status": "complete",
+  "scenes": [
+    {
+      "id": "dl3dv-27-library",
+      "title": "DL3DV · library",
+      "previewFrame": 26,
+      "original": {
+        "camera": [
+          1.6488628387451172,
+          0.2117629200220108,
+          1.786850094795227
+        ],
+        "target": [
+          -0.5942838191986084,
+          -0.0663532167673111,
+          11.528047561645508
+        ],
+        "up": [
+          -0.019405130296945572,
+          0.9995220899581909,
+          0.024068349972367287
+        ],
+        "fov": 95.14374096773358,
+        "ply": "assets/tokengspp/model-comparison/dl3dv-27-library/original/scene-common-viewer.ply",
+        "poster": "assets/tokengspp/model-comparison/dl3dv-27-library/original/viewer-poster.png",
+        "resolution": [
+          256,
+          448
+        ]
+      },
+      "variants": {
+        "ssim": {
+          "camera": [
+            1.6488628387451172,
+            0.2117629200220108,
+            1.786850094795227
+          ],
+          "target": [
+            -0.5942838191986084,
+            -0.0663532167673111,
+            11.528047561645508
+          ],
+          "up": [
+            -0.019405130296945572,
+            0.9995220899581909,
+            0.024068349972367287
+          ],
+          "fov": 95.14374096773358,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-27-library/latent-ssim/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-27-library/latent-ssim/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        },
+        "lpips": {
+          "camera": [
+            1.6488628387451172,
+            0.2117629200220108,
+            1.786850094795227
+          ],
+          "target": [
+            -0.5942838191986084,
+            -0.0663532167673111,
+            11.528047561645508
+          ],
+          "up": [
+            -0.019405130296945572,
+            0.9995220899581909,
+            0.024068349972367287
+          ],
+          "fov": 95.14374096773358,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-27-library/latent-lpips/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-27-library/latent-lpips/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3dv-21-bus-shelter",
+      "title": "DL3DV · bus shelter",
+      "previewFrame": 26,
+      "original": {
+        "camera": [
+          -2.3617043495178223,
+          0.03783213347196579,
+          1.5584912300109863
+        ],
+        "target": [
+          -1.1732839345932007,
+          0.024964923039078712,
+          11.487615585327148
+        ],
+        "up": [
+          -0.0009184702066704631,
+          0.9999986886978149,
+          0.001405820483341813
+        ],
+        "fov": 96.7466401212665,
+        "ply": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/original/scene-common-viewer.ply",
+        "poster": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/original/viewer-poster.png",
+        "resolution": [
+          256,
+          448
+        ]
+      },
+      "variants": {
+        "ssim": {
+          "camera": [
+            -2.3617043495178223,
+            0.03783213347196579,
+            1.5584912300109863
+          ],
+          "target": [
+            -1.1732839345932007,
+            0.024964923039078712,
+            11.487615585327148
+          ],
+          "up": [
+            -0.0009184702066704631,
+            0.9999986886978149,
+            0.001405820483341813
+          ],
+          "fov": 96.7466401212665,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/latent-ssim/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/latent-ssim/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        },
+        "lpips": {
+          "camera": [
+            -2.3617043495178223,
+            0.03783213347196579,
+            1.5584912300109863
+          ],
+          "target": [
+            -1.1732839345932007,
+            0.024964923039078712,
+            11.487615585327148
+          ],
+          "up": [
+            -0.0009184702066704631,
+            0.9999986886978149,
+            0.001405820483341813
+          ],
+          "fov": 96.7466401212665,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/latent-lpips/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-21-bus-shelter/latent-lpips/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3dv-1-conservatory",
+      "title": "DL3DV · conservatory",
+      "previewFrame": 26,
+      "original": {
+        "camera": [
+          -3.361374855041504,
+          -0.03122064471244812,
+          -0.07306087017059326
+        ],
+        "target": [
+          -1.0161011219024658,
+          -1.225291132926941,
+          9.574419975280762
+        ],
+        "up": [
+          0.03221229091286659,
+          0.9928370118141174,
+          0.11505287140607834
+        ],
+        "fov": 98.56019355584175,
+        "ply": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/original/scene-common-viewer.ply",
+        "poster": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/original/viewer-poster.png",
+        "resolution": [
+          256,
+          448
+        ]
+      },
+      "variants": {
+        "ssim": {
+          "camera": [
+            -3.361374855041504,
+            -0.03122064471244812,
+            -0.07306087017059326
+          ],
+          "target": [
+            -1.0161011219024658,
+            -1.225291132926941,
+            9.574419975280762
+          ],
+          "up": [
+            0.03221229091286659,
+            0.9928370118141174,
+            0.11505287140607834
+          ],
+          "fov": 98.56019355584175,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/latent-ssim/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/latent-ssim/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        },
+        "lpips": {
+          "camera": [
+            -3.361374855041504,
+            -0.03122064471244812,
+            -0.07306087017059326
+          ],
+          "target": [
+            -1.0161011219024658,
+            -1.225291132926941,
+            9.574419975280762
+          ],
+          "up": [
+            0.03221229091286659,
+            0.9928370118141174,
+            0.11505287140607834
+          ],
+          "fov": 98.56019355584175,
+          "ply": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/latent-lpips/scene-common-viewer.ply",
+          "poster": "assets/tokengspp/model-comparison/dl3dv-1-conservatory/latent-lpips/viewer-poster.png",
+          "resolution": [
+            256,
+            448
+          ]
+        }
+      }
+    }
+  ]
+}
